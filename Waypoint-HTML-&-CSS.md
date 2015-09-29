@@ -11,7 +11,13 @@ Do you see the code in your text editor that says `<h1>Hello</h1>`? That's an HT
 Most HTML elements have an opening tag and a closing tag. Opening tags look like this: `<h1>`. Closing tags look like this: `</h1>`. Note that the only difference between opening tags and closing tags is that closing tags have a slash after their opening angle bracket.
 
 ## Headline with the h2 Element
-You can create different levels of Heading elements by using **h1, h2, h3, h4, h5, h6** which will result on different sizes.
+Add an h2 tag that says "CatPhotoApp" to create a second HTML element below your "Hello World" h1 element.
+
+The h2 element you enter will create an h2 element on the website.
+
+This element tells the browser how to render the text that it contains.
+
+h2 elements are slightly smaller than h1 elements. There are also h3, h4, h5 and h6 elements.
 
 ```html
 <h1>Hello World</h1>
