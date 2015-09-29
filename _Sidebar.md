@@ -1,4 +1,4 @@
-1. [Welcome!](https://github.com/gjsmith3rd/My-FreeCodeCamp-Code-Wiki/wiki#welcome)
+1. [Welcome!](https://github.com/gjsmith3rd/FreeCodeCamp-Code-Wiki/wiki#welcome)
 2. [Contact](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#contact-me)
 3. [HTML5 and CSS](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#html5-and-css)
 4. [Responsive Design with Bootstrap](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki#responsive-design-with-bootstrap)
