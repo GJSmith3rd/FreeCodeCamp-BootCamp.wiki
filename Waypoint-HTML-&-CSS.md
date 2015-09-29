@@ -25,9 +25,11 @@ h2 elements are slightly smaller than h1 elements. There are also h3, h4, h5 and
 ```
 
 ## Inform with the Paragraph Element
-`p` elements are the preferred element for normal-sized paragraph text on websites. P is short for "paragraph".
+Create a p element below your h2 element, and give it the text "Hello Paragraph".
 
-You can create a p element like so: `<p>I'm a p tag!</p>`.
+p elements are the preferred element for normal-sized paragraph text on websites. P is short for "paragraph".
+
+You can create a p element like so: <p>I'm a p tag!</p>.
 
 ```html
 <h1>Hello World</h1>
