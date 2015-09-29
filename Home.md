@@ -14,7 +14,7 @@ I will try to keep everything updated. If you are also part of the camp or would
 
 1. [Waypoint: Say Hello to HTML Elements](Waypoint-HTML-&-CSS#say-hello-to-html-elements)
 2. [Waypoint: Headline with the h2 Element](Waypoint-HTML-&-CSS#headline-with-the-h2-element)
-3. [Waypoint: Inform with the Paragraph Element]
+3. [Waypoint: Inform with the Paragraph Element](Waypoint-HTML-&-CSS#inform-with-the-paragraph-element)
 4. [Waypoint: Uncomment HTML]
 5. [Waypoint: Comment out HTML]
 6. [Waypoint: Fill in the Blank with Placeholder Text]
