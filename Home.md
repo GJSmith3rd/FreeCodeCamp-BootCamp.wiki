@@ -8,11 +8,10 @@ I will try to keep everything updated. If you are also part of the camp or would
 ## Contact me
 **Gilbert Joseph Smith III**
 
-![@gjsmith3rd](https://avatars0.githubusercontent.com/gjsmith3rd?&s=128)
 
-[Github](https://github.com/gjsmith3rd) | [FreeCodeCamp](http://www.freecodecamp.com/gjsmith3rd) |  [CodePen](http://codepen.io/gjsmith3rd/) | [LinkedIn](https://www.linkedin.com/in/gjsmith3rd) | [Blog/Site](https://gjsmith3rd.github.io/) | [E-Mail](mailto:contact@mobileCreature.com)
 
 ## HTML5 and CSS
+0. [TEST: test]()
 1. [Waypoint: Say Hello to HTML Elements](https://github.com/gjsmith3rd/FreeCodeCamp-Wiki/wiki/HTML-&-CSS#say-hello-to-html-elements)
 2. [Waypoint: Headline with the h2 Element](https://github.com/gjsmith3rd/FreeCodeCamp-Wiki/wiki/HTML-&-CSS#headline-with-the-h2-element)
 3. [Waypoint: Inform with the Paragraph Element](https://github.com/gjsmith3rd/FreeCodeCamp-Wiki/wiki/HTML-&-CSS#inform-with-the-paragraph-element)
