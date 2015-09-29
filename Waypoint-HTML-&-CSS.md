@@ -6,13 +6,9 @@
 [Github](https://github.com/gjsmith3rd) | [FreeCodeCamp](http://www.freecodecamp.com/gjsmith3rd) |  [CodePen](http://codepen.io/gjsmith3rd/) | [LinkedIn](https://www.linkedin.com/in/gjsmith3rd) | [Blog/Site](https://gjsmith3rd.github.io/) | [E-Mail](mailto:contact@mobileCreature.com)
 
 ## Say Hello to HTML Elements
-HTML elements are written with a start tag, with an end tag, with the content in between:
+Do you see the code in your text editor that says `<h1>Hello</h1>`? That's an HTML element.
 
-`<tagname>content</tagname>` The HTML element is everything from the start tag to the end tag:
-
-`<p>My first HTML paragraph.</p>`
-
-Opening tags look like this: `<h1>`. Closing tags look like this: `</h1>`  Note that the only difference between opening tags and closing tags is that closing tags have a slash after their opening angle bracket.
+Most HTML elements have an opening tag and a closing tag. Opening tags look like this: `<h1>`. Closing tags look like this: `</h1>`. Note that the only difference between opening tags and closing tags is that closing tags have a slash after their opening angle bracket.
 
 ## Headline with the h2 Element
 You can create different levels of Heading elements by using **h1, h2, h3, h4, h5, h6** which will result on different sizes.
