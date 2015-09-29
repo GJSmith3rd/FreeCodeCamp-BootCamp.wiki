@@ -13,7 +13,7 @@ I will try to keep everything updated. If you are also part of the camp or would
 ## HTML5 and CSS
 
 1. [Waypoint: Say Hello to HTML Elements](Waypoint-HTML-&-CSS#say-hello-to-html-elements)
-2. [Waypoint: Headline with the h2 Element](Headline-with-the-h2-Element)
+2. [Waypoint: Headline with the h2 Element](Waypoint-HTML-&-CSS#Headline-with-the-h2-Element)
 3. [Waypoint: Inform with the Paragraph Element]
 4. [Waypoint: Uncomment HTML]
 5. [Waypoint: Comment out HTML]
