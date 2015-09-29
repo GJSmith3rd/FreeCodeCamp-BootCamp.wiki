@@ -11,7 +11,7 @@ I will try to keep everything updated. If you are also part of the camp or would
 
 
 ## HTML5 and CSS
-0. [TEST: test]()
+0. [TEST: test]
 1. [Waypoint: Say Hello to HTML Elements](https://github.com/gjsmith3rd/FreeCodeCamp-Wiki/wiki/HTML-&-CSS#say-hello-to-html-elements)
 2. [Waypoint: Headline with the h2 Element](https://github.com/gjsmith3rd/FreeCodeCamp-Wiki/wiki/HTML-&-CSS#headline-with-the-h2-element)
 3. [Waypoint: Inform with the Paragraph Element](https://github.com/gjsmith3rd/FreeCodeCamp-Wiki/wiki/HTML-&-CSS#inform-with-the-paragraph-element)
