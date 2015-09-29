@@ -1,9 +1,9 @@
-# Author
-![@Rafase282](https://avatars0.githubusercontent.com/Rafase282?&s=128)
+## Contact me
+**Gilbert Joseph Smith III**
 
-Submitted by Rafase282
+![@gjsmith3rd](https://avatars0.githubusercontent.com/gjsmith3rd?&s=128)
 
-[Github](https://github.com/Rafase282) | [FreeCodeCamp](http://www.freecodecamp.com/rafase282) | [CodePen](http://codepen.io/Rafase282/) | [LinkedIn](https://www.linkedin.com/in/rafase282) | [Blog/Site](https://rafase282.wordpress.com/) | [E-Mail](mailto:rafase282@gmail.com)
+[Github](https://github.com/gjsmith3rd) | [FreeCodeCamp](http://www.freecodecamp.com/gjsmith3rd) |  [CodePen](http://codepen.io/gjsmith3rd/) | [LinkedIn](https://www.linkedin.com/in/gjsmith3rd) | [Blog/Site](https://gjsmith3rd.github.io/) | [E-Mail](mailto:contact@mobileCreature.com)
 
 ## Say Hello to HTML Elements
 HTML elements are written with a start tag, with an end tag, with the content in between:
@@ -765,7 +765,7 @@ Hex code follows the red-green-blue, or rgb format. The first two digits of hex 
 So to get the absolute brightest red, you would just use `F` for the first and second digits (the highest possible value) and `0` for the third, fourth, fifth and sixth digits (the lowest possible value).
 
 ## Use Hex Code to Color Elements Green
-Just as with [red](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/HTML-&-CSS#use-hex-code-to-color-elements-red) and the others.
+Just as with [red](https://github.com/gjsmith3rd/My-FreeCodeCamp-Code/wiki/HTML-&-CSS#use-hex-code-to-color-elements-red) and the others.
 
 ```html
 <style>
@@ -776,7 +776,7 @@ Just as with [red](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/HTML-&
 ```
 
 ## Use Hex Code to Color Elements Blue
-Just as with [red](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/HTML-&-CSS#use-hex-code-to-color-elements-red) and the others.
+Just as with [red](https://github.com/gjsmith3rd/My-FreeCodeCamp-Code/wiki/HTML-&-CSS#use-hex-code-to-color-elements-red) and the others.
 
 ```html
 <style>
@@ -841,4 +841,4 @@ RGB value orange: `rgb(255, 165, 0)`
 ## Use RGB to Color Elements Gray
 RGB value for gray: `rgb(128, 128, 128)`
 
-## [Go Home](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki)
+## [Go Home](https://github.com/gjsmith3rd/My-FreeCodeCamp-Code/wiki)
