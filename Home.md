@@ -1,5 +1,3 @@
-#TEST2
-
 # Welcome!
 This repository is not for an app but more as a journal where I keep a record of everything I have done and learned from FreeCodeCamp. I decided to use a wiki as I can put more information easily on it. You will find my code there and also on the right directories if you just want to see the code.
 
@@ -14,7 +12,7 @@ I will try to keep everything updated. If you are also part of the camp or would
 
 ## HTML5 and CSS
 
-1. [Waypoint: Say Hello to HTML Elements]
+1. [Waypoint: Say Hello to HTML Elements](Waypoint-HTML-&-CSS#say-hello-to-html-elements)
 2. [Waypoint: Headline with the h2 Element]
 3. [Waypoint: Inform with the Paragraph Element]
 4. [Waypoint: Uncomment HTML]
