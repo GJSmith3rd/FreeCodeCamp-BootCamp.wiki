@@ -8,7 +8,7 @@ I will try to keep everything updated. If you are also part of the camp or would
 
 ![@gjsmith3rd](https://avatars0.githubusercontent.com/gjsmith3rd?&s=128)
 
-[Github](https://github.com/gjsmith3rd) | [FreeCodeCamp](http://www.freecodecamp.com/gjsmith3rd) |  [CodePen](http://codepen.io/gjsmith3rd/) | [LinkedIn](https://www.linkedin.com/in/gjsmith3rd) | [Blog/Site](https://gjsmith3rd.wordpress.com/) | [E-Mail](mailto:gjsmith3rd@gmail.com)
+[Github](https://github.com/gjsmith3rd) | [FreeCodeCamp](http://www.freecodecamp.com/gjsmith3rd) |  [CodePen](http://codepen.io/gjsmith3rd/) | [LinkedIn](https://www.linkedin.com/in/gjsmith3rd) | [Blog/Site](https://gjsmith3rd.github.io/) | [E-Mail](mailto:contact@mobileCreature.com)
 
 ## HTML5 and CSS
 1. [Waypoint: Say Hello to HTML Elements](https://github.com/gjsmith3rd/My-FreeCodeCamp-Code/wiki/HTML-&-CSS#say-hello-to-html-elements)
