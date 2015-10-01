@@ -38,11 +38,19 @@ You can create a p element like so: `<p>`I'm a p tag!`</p>`.
 ```
 
 ## Uncomment HTML
-Given that there are two ways to write comments in JavaScript:
-1. Using `//`
-2. Using `<!-- text -->`
+Uncomment your h1, h2 and p elements.
+
+Commenting is a way that you can leave comments within your code without affecting the code itself.
+
+Commenting is also a convenient way to make code inactive without having to delete it entirely.
+
+You can start a comment with `<!-- and end a comment with -->`.
 
 You can easily uncomment by just removing the comment elements.
+
+`<h1>Hello World</h1>
+<h2>CatPhotoApp</h2>
+<p>Hello Paragraph</p>`
 
 ## Comment out HTML
 Commenting is a way that you can leave comments within your code without affecting the code itself.
