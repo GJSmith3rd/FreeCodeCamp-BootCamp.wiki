@@ -15,7 +15,7 @@ This repository is not an app or code for a specific project but a public wiki o
 3. [Waypoint: Inform with the Paragraph Element](Waypoint-HTML-&-CSS#inform-with-the-paragraph-element)
 4. [Waypoint: Uncomment HTML](Waypoint-HTML-&-CSS#uncomment-html)
 5. [Waypoint: Comment out HTML](Waypoint-HTML-&-CSS#comment-out-html)
-6. [Waypoint: Fill in the Blank with Placeholder Text]
+6. [Waypoint: Fill in the Blank with Placeholder Text](Waypoint-HTML-&-CSS#fill-in-the-blank-with-placeholder-text)
 7. [Waypoint: Delete HTML Elements]
 8. [Waypoint: Change the Color of Text]
 9. [Waypoint: Use CSS Selectors to Style Elements]
