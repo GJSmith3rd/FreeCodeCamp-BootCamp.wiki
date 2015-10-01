@@ -55,20 +55,23 @@ You can easily uncomment by just removing the comment elements.
 ```
 
 ## Comment out HTML
-Commenting is a way that you can leave comments within your code without affecting the code itself.
+Comment out your h1 element and your p element, but leave your h2 element uncommented.
 
-It is also a convenient way to make code inactive without having to delete it entirely.
+Remember that in order to start a comment, you need to use `<!-- and to end a comment, you need to use -->`.
 
-You can start a comment with `<!-- and end a comment with -->`.
+Here you'll need to end the comment before your h2 element begins.
 
 ```html
 <!--
 <h1>Hello World</h1>
+-->
 
 <h2>CatPhotoApp</h2>
 
+<!--
 <p>Hello Paragraph</p>
 -->
+>
 ```
 
 ## Fill in the Blank with Placeholder Text
