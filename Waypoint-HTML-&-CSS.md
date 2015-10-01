@@ -48,9 +48,11 @@ You can start a comment with `<!-- and end a comment with -->`.
 
 You can easily uncomment by just removing the comment elements.
 
-`<h1>Hello World</h1>
+```html
+<h1>Hello World</h1>
 <h2>CatPhotoApp</h2>
-<p>Hello Paragraph</p>`
+<p>Hello Paragraph</p>
+```
 
 ## Comment out HTML
 Commenting is a way that you can leave comments within your code without affecting the code itself.
