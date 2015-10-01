@@ -1,7 +1,5 @@
 # Welcome!
-This repository is not for an app but more as a journal where I keep a record of everything I have done and learned from FreeCodeCamp. I decided to use a wiki as I can put more information easily on it. You will find my code there and also on the right directories if you just want to see the code.
-
-I will try to keep everything updated. If you are also part of the camp or would like to contribute in any way then feel free to contact me. The purpose of this is for reference and learning material overall, for everyone as it is public.
+This repository is not an app or code for a specific project but a public wiki of my journey while studying Front-End and Full Stack Web Development at FreeCodeCamp. Here you will find the most of challenges and code used. The wiki is not a tutorial or step by step lesson but more of a general record of the tasks and code used.
 
 ## Contact me
 **Gilbert Joseph Smith III**
@@ -298,3 +296,6 @@ I will try to keep everything updated. If you are also part of the camp or would
 4. Basejump: Chart the Stock Market
 5. Basejump: Manage a Book Trading Club
 6. Basejump: Build a Pinterest Clone
+
+## Original Fork
+This Wiki was originally forked from [Rafase282 WIKI](https://github.com/Rafase282/My-FreeCodeCamp-Code) which provides a more detailed and instructive version.
